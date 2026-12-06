@@ -1,0 +1,6 @@
+sha256  file
+46799f1613976cac6b355c48ab87e5c307a5e57350c4e7412b834dd987a6b3f3  attachments/Truncation Levels and Spacetime A; Information Conservation, Computability, and Necessary Conditions for the Generation of Hierarchical Structure.pdf
+ff237f3ebce656d3f440f459d8948ac11c2c26e5df6e46ca1f091c4362a597a3  attachments/Truncation Levels and Spacetime B; The Necessary Termination of Hierarchical Chains under the Two Weakest Constraints.pdf
+1d8e21318ef4aef82a2737d43b89d40b056740f46451fac432b3a707717ea015  attachments/Truncation Levels and Spacetime C; Time Layers and Spatial Layers---A Unified Language of Quotient Maps, Inverse Systems, and Projective Limits.pdf
+1cccfd59e00d4f801e1cbf4653306a1c38d009d798d761f463951707af10f64f  attachments/Truncation Levels and Spacetime D； Rigid Phase of Geometric Soft Truncationtextemdash An Explicit Anatomy.pdf
+5faa8ab78baa7d6b5fd8df1e55ee0438c0aba9eedb2087cad74d74315855c283  attachments/Truncation Levels and Spacetime E; Satisfiability, Unsatisfiability, and an Explicit Truncation-Level Chain for the Bridge Hypothesis.pdf
